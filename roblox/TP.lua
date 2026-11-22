@@ -46,6 +46,7 @@ local MapsData = {
             {name="Masuk Ke Highwind Isle", pos=Vector3.new(-1026, 85, 3997)},
             {name="Higwind Isle", pos=Vector3.new(536, 1894, -5860)},
 			{name="Sell Ikan", pos=Vector3.new(627, 1899, -5749)},
+			{name="Remove Mutation", pos=Vector3.new(662, 1900, -5564)},
 			{name="NPC HArbour Master", pos=Vector3.new(643, 1899, -5560)},
 			{name="NPC Sky Cartographer", pos=Vector3.new(748, 1889, -5793)},
 			{name="Steamforg Workshop", pos=Vector3.new(171, 1914, -5626)},
@@ -56,38 +57,19 @@ local MapsData = {
 			
         }
     },
+
 	{
-        name = "Hallowen Eve",
+        name = "Cloudstone Temple",
         spots = {
-            {name="Hallowen Eve", pos=Vector3.new(456, 1894, -5675)},
-            {name="Pumpkin Island Tele", pos=Vector3.new(538, 1899, -5829)},
-			{name="Resurrection Machine", pos=Vector3.new(539, 1903, -5647)},
-			{name="Shop", pos=Vector3.new(648, 1903, -5571)},
-			{name="NPC Pizza", pos=Vector3.new(434, 1899, -5586)},
-			{name="Stolen Pizza", pos=Vector3.new(608, 1899, -5513)},
-			{name="Jembatan 1", pos=Vector3.new(538, 1901, -5670)},
-			{name="Jembatan 2", pos=Vector3.new(571, 1901, -5605)},
-			{name="Jembatan 3", pos=Vector3.new(501, 1901, -5608)},
-			{name="Spot Meyra", pos=Vector3.new(411, 1898, -5647)},
-			{name="Spot FG2", pos=Vector3.new(553, 1900, -5769)}
-        }
-    },
-{
-        name = "The Forgotten Graveyard",
-        spots = {
-            {name="NPC Ferryman", pos=Vector3.new(544, 1916, -5432)},
-            {name="The Forgotten Graveyard", pos=Vector3.new(509, 1923, -5283)},
-			{name="NPC Eldritch", pos=Vector3.new(570, 1963, -5046)},
-			{name="Hallowen Couldrown", pos=Vector3.new(494, 1923, -5284)},
-			{name="Spot Soulveil Koil", pos=Vector3.new(509, 1930, -5153)},
-			{name="Spot Hiu", pos=Vector3.new(549, 1927, -5208)},
-			{name="Spot FG", pos=Vector3.new(572, 1963, -5055)},
-			{name="Tottem 1 (Merah)", pos=Vector3.new(598, 1914, -5122)},
-			{name="Tottem 2 (Biru)", pos=Vector3.new(517, 1921, -5176)},
-			{name="Tottem 3 (Orange)", pos=Vector3.new(618, 1915, -5165)},
+            {name="Cloudstone Temple", pos=Vector3.new(287, 690, -5574)},
+            {name="NPC", pos=Vector3.new(57, 678, -5686)},
+			{name="Spot SC 1", pos=Vector3.new(237, 678, -5592)},
+			{name="Spot SC 2", pos=Vector3.new(237, 678, -5592)},
+			
 			
         }
     },
+
 	{
         name = "Throne Room",
         spots = {
