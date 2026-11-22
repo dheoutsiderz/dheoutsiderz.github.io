@@ -46,7 +46,8 @@ local MapsData = {
             {name="Masuk Ke Highwind Isle", pos=Vector3.new(-1026, 85, 3997)},
             {name="Higwind Isle", pos=Vector3.new(536, 1894, -5860)},
 			{name="Sell Ikan", pos=Vector3.new(627, 1899, -5749)},
-			{name="Remove Mutation", pos=Vector3.new(662, 1900, -5564)},
+			{name="Recharge Radar", pos=Vector3.new(663, 1900, -5566)},
+			{name="Wash Fish", pos=Vector3.new(666, 1900, -5561)},
 			{name="NPC HArbour Master", pos=Vector3.new(643, 1899, -5560)},
 			{name="NPC Sky Cartographer", pos=Vector3.new(748, 1889, -5793)},
 			{name="Steamforg Workshop", pos=Vector3.new(171, 1914, -5626)},
@@ -65,6 +66,8 @@ local MapsData = {
             {name="NPC", pos=Vector3.new(57, 678, -5686)},
 			{name="Spot SC 1", pos=Vector3.new(237, 678, -5592)},
 			{name="Spot SC 2", pos=Vector3.new(237, 678, -5592)},
+			{name="nambang", pos=Vector3.new(237, 678, -5592)}
+			
 			
 			
         }
@@ -79,7 +82,7 @@ local MapsData = {
             {name="Spot Api 1", pos=Vector3.new(-1274, -856, 5535)},
 			{name="Spot Api 2", pos=Vector3.new(-1335, -856, 5550)},
 			{name="Spot Tempest 1", pos=Vector3.new(-1351, -856, 5612)},
-			{name="Spot Tempest 2", pos=Vector3.new(-1351, -856, 5612)},
+			{name="Spot Tempest 2", pos=Vector3.new(-1308, -856, 5654)},
 			{name="Spot Es 1", pos=Vector3.new(-1248, -856, 5641)},
 			{name="Spot Es 2", pos=Vector3.new(-1229, -856, 5580)}
 			
