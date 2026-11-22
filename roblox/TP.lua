@@ -64,6 +64,7 @@ local MapsData = {
         spots = {
             {name="Cloudstone Temple", pos=Vector3.new(287, 690, -5574)},
             {name="NPC", pos=Vector3.new(57, 678, -5686)},
+			{name="Cloudstone Depts", pos=Vector3.new(1238, 662, -5928)},
 			{name="Spot SC 1", pos=Vector3.new(237, 678, -5592)},
 			{name="Spot SC 2", pos=Vector3.new(237, 678, -5592)},
 			{name="nambang", pos=Vector3.new(237, 678, -5592)}
