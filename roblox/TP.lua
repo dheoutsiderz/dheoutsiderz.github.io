@@ -154,7 +154,7 @@ local MapsData = {
         name = "Ancient Jungle",
         spots = {
             {name="Ancient Jungle", pos=Vector3.new(1282,2,-131)},
-			{name="Enchant Kuil", pos=Vector3.new(1482,127,-581)},
+			{name="Enchant Kuil", pos=Vector3.new(1479, 127, -600)},
             {name="Jual Ikan Jungle", pos=Vector3.new(1327,7,-207)},
             {name="Beli Bamboo Rod", pos=Vector3.new(1572,-42,-644)},
             {name="Beli Floral Bait", pos=Vector3.new(1380,-42,-620)},
@@ -191,7 +191,7 @@ local MapsData = {
         name = "Esoterik",
         spots = {
             {name="esoterik Lift", pos=Vector3.new(2105,-27,1356)},
-            {name="Enchant Eso", pos=Vector3.new(3227,-1303,1403)},
+            {name="Enchant Eso", pos=Vector3.new(3236, -1303, 1398)},
             {name="Spot 1 Eso", pos=Vector3.new(3186,-1303,1366)},
             {name="Spot 2 Eso", pos=Vector3.new(3256,-1302,1409)},
             {name="Spot 3 Eso", pos=Vector3.new(3300,-1303,1371)},
