@@ -54,6 +54,7 @@ local MapsData = {
 			{name="Air Ship", pos=Vector3.new(798, 1887, -5843)},
 			{name="Spot FG SC 1", pos=Vector3.new(448, 1894, -5674)},
 			{name="Spot FG SC 2", pos=Vector3.new(777, 1887, -5822)},
+			{name="Spot ANOMALY", pos=Vector3.new(411, 1918, -5860)},
 			
 			
         }
