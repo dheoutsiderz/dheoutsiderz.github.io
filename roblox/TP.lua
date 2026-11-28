@@ -470,19 +470,18 @@ local MapsData = {
         }
     },
 	{
-        name = "Vibu",
+        name = "The Great Build",
         spots = {
-            {name="CP 01", pos=Vector3.new(23, 59, -342)},
-            {name="CP 02", pos=Vector3.new(618, 184, -1412)},
-			{name="CP 03", pos=Vector3.new(1228, 484, -2685)},
-			{name="CP 04", pos=Vector3.new(1638, 680, -3972)},
-			{name="CP 05", pos=Vector3.new(1633, 1032, -5240)},
-			{name="CP 06", pos=Vector3.new(1302, 1228, -6774)},
-			{name="CP 07", pos=Vector3.new(758, 1312, -7922)},
-			{name="CP 08", pos=Vector3.new(669, 1328, -9163)},
-			{name="CP 09", pos=Vector3.new(985, 1756, -10378)},
-			{name="CP 10", pos=Vector3.new(1333, 2076, -11407)},
-			{name="Summit", pos=Vector3.new(671, 2481, -12277)}
+            {name="CP 01", pos=Vector3.new(-512, 5507, -698)},
+            {name="CP 02", pos=Vector3.new(-1140, 5390, -708)},
+			{name="CP 03", pos=Vector3.new(-1122, 5442, -549)},
+			{name="CP 04", pos=Vector3.new(-1006, 5325, -549)},
+			{name="CP 05", pos=Vector3.new(-149, 6318, -699)},
+			{name="CP 06", pos=Vector3.new(-620, 6464, -280)},
+			{name="CP 07", pos=Vector3.new(-388, 8655, -763)},
+			{name="CP 08", pos=Vector3.new(50, 15738, -1163)},
+			{name="CP 09", pos=Vector3.new(88, 15799, -939)},
+			{name="CP 10", pos=Vector3.new(-270, 8657, -1 )},
         }
     },
 }
