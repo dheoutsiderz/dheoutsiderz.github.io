@@ -479,7 +479,7 @@ local MapsData = {
 			{name="CP 05", pos=Vector3.new(-149, 6318, -699)},
 			{name="CP 06", pos=Vector3.new(-620, 6464, -280)},
 			{name="CP 07", pos=Vector3.new(-388, 8655, -763)},
-			{name="CP 08", pos=Vector3.new(50, 15738, -1163)},
+			{name="CP 08", pos=Vector3.new(95, 15737, -1171)},
 			{name="CP 09", pos=Vector3.new(88, 15799, -939)},
 			{name="CP 10", pos=Vector3.new(-270, 8657, -1 )},
         }
