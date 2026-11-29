@@ -23,6 +23,7 @@ local MapsData = {
      {
         name = "!My Spot",
         spots = {
+			{name="Cake Birthday", pos=Vector3.new(167, 99, 2899)},
 			{name="Spot Everbloom", pos=Vector3.new(-598, 6, 543)},
 			{name="Spot Puggy", pos=Vector3.new(1478, 1, -442)},
             {name="Spot DINO RUIN", pos=Vector3.new(6097,-586,4663)},
@@ -38,6 +39,21 @@ local MapsData = {
             {name="Spot Lochness 1", pos=Vector3.new(-619,7,639)},
             {name="Spot Lochness 2", pos=Vector3.new(-658,17,491)},
             {name="Spot Lochness 3", pos=Vector3.new(-626,19,422)}
+        }
+    },
+
+	{
+        name = "MISI Journey",
+        spots = {
+            {name="Misi 1 Fisherman", pos=Vector3.new(-133, 11, 2816)},
+            {name="Misi 2  Kohana", pos=Vector3.new(-581, 7, 677)},
+			{name="Misi 3 Lost Isle", pos=Vector3.new(-3595, 5, -1026)},
+			{name="Misi 4 Ancient Jungle", pos=Vector3.new(1504, 7, -370)},
+			{name="Misi 5 Pirtaes Cope", pos=Vector3.new(3465, 10, 3390)},
+			{name="Misi 6 Stingray", pos=Vector3.new(-1923, 100, -883)}
+			
+			
+			
         }
     },
 	{
@@ -215,6 +231,9 @@ local MapsData = {
 	    {
         name = "Pirate Cove",
         spots = {
+			{name="Pirate Cove", pos=Vector3.new(3185, 5, 3567)},
+			{name="Jual Ikan", pos=Vector3.new(3311, 10, 3469)},
+			{name="Advance Divine Gear", pos=Vector3.new(3498, 4, 3447)},
             {name="Spot Leviatan", pos=Vector3.new(3422,4,3507)},
             {name="Spot Mega 1", pos=Vector3.new(3398,4,3458)},
             {name="Spot Mega 2", pos=Vector3.new(3390,8,3320)},
