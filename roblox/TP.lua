@@ -23,6 +23,7 @@ local MapsData = {
      {
         name = "!My Spot",
         spots = {
+			
 			{name="Cake Birthday", pos=Vector3.new(167, 99, 2899)},
 			{name="Spot Everbloom", pos=Vector3.new(-598, 6, 543)},
 			{name="Spot Puggy", pos=Vector3.new(1478, 1, -442)},
@@ -39,6 +40,13 @@ local MapsData = {
             {name="Spot Lochness 1", pos=Vector3.new(-619,7,639)},
             {name="Spot Lochness 2", pos=Vector3.new(-658,17,491)},
             {name="Spot Lochness 3", pos=Vector3.new(-626,19,422)}
+        }
+    },
+	{
+        name = "glacial",
+        spots = {
+            {name="Glacial 1", pos=Vector3.new(835, 5, 3625)},
+            {name="Glacial 2", pos=Vector3.new(890, 3, 3706)},
         }
     },
 
