@@ -23,7 +23,7 @@ local MapsData = {
      {
         name = "!My Spot",
         spots = {
-			
+			{name="Spaot Dark Mega", pos=Vector3.new(-2121, 4, -152)},
 			{name="Cake Birthday", pos=Vector3.new(167, 99, 2899)},
 			{name="Spot Everbloom", pos=Vector3.new(-598, 6, 543)},
 			{name="Spot Puggy", pos=Vector3.new(1478, 1, -442)},
