@@ -23,7 +23,7 @@ local MapsData = {
      {
         name = "!My Spot",
         spots = {
-			{name="Spaot Dark Mega", pos=Vector3.new(-2121, 4, -152)},
+            {name="Spaot Dark Mega", pos=Vector3.new(-2121, 4, -152)},
 			{name="Cake Birthday", pos=Vector3.new(167, 99, 2899)},
 			{name="Spot Everbloom", pos=Vector3.new(-598, 6, 543)},
 			{name="Spot Puggy", pos=Vector3.new(1478, 1, -442)},
@@ -42,13 +42,14 @@ local MapsData = {
             {name="Spot Lochness 3", pos=Vector3.new(-626,19,422)}
         }
     },
-	{
+    {
         name = "glacial",
         spots = {
             {name="Glacial 1", pos=Vector3.new(835, 5, 3625)},
             {name="Glacial 2", pos=Vector3.new(890, 3, 3706)},
         }
     },
+
 
 	{
         name = "MISI Journey",
@@ -88,7 +89,8 @@ local MapsData = {
         name = "Cloudstone Temple",
         spots = {
             {name="Cloudstone Temple", pos=Vector3.new(287, 690, -5574)},
-            {name="NPC", pos=Vector3.new(57, 678, -5686)},
+            {name="NPC Misi Rod", pos=Vector3.new(209, 690, -5499)},
+            {name="NPC Nambang", pos=Vector3.new(57, 678, -5686)},
 			{name="Cloudstone Depts", pos=Vector3.new(1238, 662, -5928)},
 			{name="Spot SC 1", pos=Vector3.new(237, 678, -5592)},
 			{name="Spot SC 2", pos=Vector3.new(237, 678, -5592)},
@@ -499,16 +501,19 @@ local MapsData = {
 	{
         name = "The Great Build",
         spots = {
-            {name="CP 01", pos=Vector3.new(-512, 5507, -698)},
-            {name="CP 02", pos=Vector3.new(-1140, 5390, -708)},
-			{name="CP 03", pos=Vector3.new(-1122, 5442, -549)},
-			{name="CP 04", pos=Vector3.new(-1006, 5325, -549)},
-			{name="CP 05", pos=Vector3.new(-149, 6318, -699)},
-			{name="CP 06", pos=Vector3.new(-620, 6464, -280)},
-			{name="CP 07", pos=Vector3.new(-388, 8655, -763)},
-			{name="CP 08", pos=Vector3.new(95, 15737, -1171)},
-			{name="CP 09", pos=Vector3.new(88, 15799, -939)},
-			{name="CP 10", pos=Vector3.new(-270, 8657, -1 )},
+            {name="01 Bata 1540", pos=Vector3.new(-512, 5507, -698)},
+            {name="02", pos=Vector3.new(-1140, 5390, -708)},
+			{name="03", pos=Vector3.new(-1122, 5442, -549)},
+			{name="04 Dpn kastil ", pos=Vector3.new(-1006, 5325, -549)},
+			{name="05 Awan 1770", pos=Vector3.new(-149, 6318, -699)},
+			{name="06 Bata 1810", pos=Vector3.new(-620, 6464, -280)},
+			{name="07 UFO 2400", pos=Vector3.new(-388, 8655, -763)},
+            {name="08 UFO SINAR 2400", pos=Vector3.new(-244, 8569, 54)},
+			{name="09 Saturnus 4400", pos=Vector3.new(95, 15737, -1171)},
+			{name="10 Saturnus 4400", pos=Vector3.new(88, 15799, -939)},
+			
+            {name="CP 10", pos=Vector3.new(-135, 6, -575)},
+            
         }
     },
 }
