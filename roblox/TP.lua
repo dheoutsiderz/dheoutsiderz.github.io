@@ -43,6 +43,14 @@ local MapsData = {
         }
     },
     {
+        name = "Christmass Island",
+        spots = {
+            {name="Christmass Island", pos=Vector3.new(1108, 28, 2876)},
+            {name="Benny", pos=Vector3.new(1368, 37, 2931)},
+            {name="Buy Chcocoa", pos=Vector3.new(1486, 68, 3132)},
+        }
+    },
+    {
         name = "glacial",
         spots = {
             {name="Glacial 1", pos=Vector3.new(835, 5, 3625)},
@@ -80,7 +88,7 @@ local MapsData = {
 			{name="Spot FG SC 1", pos=Vector3.new(448, 1894, -5674)},
 			{name="Spot FG SC 2", pos=Vector3.new(777, 1887, -5822)},
 			{name="Spot ANOMALY", pos=Vector3.new(411, 1918, -5860)},
-			{name="Spot Void", pos=Vector3.new(580, 1900, -5612)},
+            {name="Spot Void", pos=Vector3.new(580, 1900, -5612)},
 			
 			
         }
@@ -91,6 +99,7 @@ local MapsData = {
         spots = {
             {name="Cloudstone Temple", pos=Vector3.new(287, 690, -5574)},
             {name="NPC Misi Rod", pos=Vector3.new(209, 690, -5499)},
+            {name="FUSE Core", pos=Vector3.new(5327, -1067, 60)},
             {name="NPC Nambang", pos=Vector3.new(57, 678, -5686)},
 			{name="Cloudstone Depts", pos=Vector3.new(1238, 662, -5928)},
 			{name="Spot SC 1", pos=Vector3.new(237, 678, -5592)},
@@ -319,21 +328,13 @@ local MapsData = {
 	{
         name = "Planet Observatory",
         spots = {
-            {name="Submarine Operator", pos=Vector3.new(421, 3, 2185)},
-            {name="D.M.C Meteorologist", pos=Vector3.new(426, 31, 2100)},
-			{name="Spot Meteor Shark 1", pos=Vector3.new(474, 5, 2217)},
-			{name="Spot Meteor Shark 2", pos=Vector3.new(525, 4, 2256)},
-			{name="Buy Charm Meteor", pos=Vector3.new(-3177, -639, -10569)},
-			{name="Underwater City", pos=Vector3.new(-3185, -637, -10243)},
-			{name="Atas Atlantis Machine", pos=Vector3.new(-3165, -624, -10449)},
-			{name="Tengah Tengah", pos=Vector3.new(-3143, -644, -10412)},
-			{name="Jembatan Kiri", pos=Vector3.new(-3223, -637, -10320)},
-			{name="Lorong", pos=Vector3.new(-3116, -667, -10522)},
-			{name="Spot 2 Pipa", pos=Vector3.new(-3092, -640, -10475)},
-			{name="Samping Pipa 2", pos=Vector3.new(-3071, -640, -10445)},
-			{name="Spot Jendela", pos=Vector3.new(-3351, -639, -10734)},
-			{name="Spot Bawah Pohon", pos=Vector3.new(-3372, -637, -10547)},
-			{name="Pipa Lorong", pos=Vector3.new(-3148, -649, -10552)}
+            {name="Planet Observatory", pos=Vector3.new(400, 3, 2084)},
+            {name="Submarine Operator", pos=Vector3.new(437, 3, 2198)},
+            {name="Fishy Researcher", pos=Vector3.new(414, 7, 2098)},
+			{name="Spot 1", pos=Vector3.new(403, 3, 2148)},
+			{name="Spot 2", pos=Vector3.new(414, 3, 2187)},
+			{name="Spot 3", pos=Vector3.new(452, 3, 2180)},
+		
         }
     },
 	{
@@ -518,7 +519,6 @@ local MapsData = {
         }
     },
 }
-
 
 -----------------------------------------------------------
 -- UI STRUCTURE
